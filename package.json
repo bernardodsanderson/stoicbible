@@ -55,7 +55,7 @@
     "tsx": "^4.23.15",
     "typescript": "^5.7.0",
     "typescript-eslint": "^8.56.1",
-    "vite": "^8.2.0"
+    "vite": "^8.4.4"
   },
   "version": "1.0.0",
   "description": "A Stoic reading library and journaling app built with TanStack Start, Firebase, and Netlify.",
